@@ -1,2 +1,2 @@
-- [parent page](./parent page)
-    - sub page()./sub page
+- [parent page](./test parent page)
+    - sub page(./test sub page)
